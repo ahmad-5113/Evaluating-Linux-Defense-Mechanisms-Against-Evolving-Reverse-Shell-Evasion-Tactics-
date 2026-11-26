@@ -97,7 +97,6 @@ nano run_project.sh
 From inside the `OS_Project` directory on the Ubuntu machine, make the master script executable and run it with root privileges. This will execute the 48 runs (Group A, B, and C) and may take a few minutes to complete:
 
 ```bash
-cd OS_Project
 chmod +x run_project.sh
 sudo ./run_project.sh
 ```
@@ -108,7 +107,6 @@ sudo ./run_project.sh
 Once the script prints `[+] Execution Complete!`, ensure you are in the `OS_Project` directory and generate the 4 analytical graphs by running:
 
 ```bash
-cd OS_Project
 python3 plot_graphs.py
 ```
 
