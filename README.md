@@ -49,7 +49,15 @@ The environment consists of a native Ubuntu Linux machine (attacker/defender) an
 
 **Ubuntu Machine (Attacker/Defender):**
 - Root/Sudo privileges.
-- Installed packages: `sysbench`, `linux-tools-common` (for `perf`), `strace`, `socat`, `netcat`, `gcc`, and `python3-bcc` (for eBPF).
+- Install all required dependencies (eBPF & kernel tools, performance & profiling tools, security & networking utilities, and compilers & Python libraries) using the following command:
+
+```bash
+sudo apt update && sudo apt install -y \
+  python3-bcc bpfcc-tools linux-headers-generic clang \
+  sysbench linux-tools-common linux-tools-generic \
+  strace socat netcat-openbsd apparmor-utils \
+  gcc python3-dev python3-pandas python3-matplotlib python3-numpy
+```
 
 **Windows Machine (Receiver):**
 - Python 3 installed and added to the system PATH.
@@ -59,9 +67,11 @@ The environment consists of a native Ubuntu Linux machine (attacker/defender) an
 
 ## How to Run the Project
 
+> **Important:** All commands below must be executed from inside the `OS_Project` directory containing the project files.
+
 ### Step 1: Start the Windows Listener
 
-On the Windows machine, open PowerShell or Command Prompt, navigate to the `OS_Project` folder, and run:
+On the Windows machine, open PowerShell or Command Prompt, navigate to the `OS_Project` directory, and run:
 
 ```powershell
 cd OS_Project
@@ -72,7 +82,7 @@ Leave this window open. It will wait for incoming connections on port `4444`.
 
 ### Step 2: Configure the Target IP
 
-On the Ubuntu machine, navigate to `OS_Project`, open `run_project.sh` in a text editor, and update the `WIN_IP` variable to match your Windows machine's local IPv4 address:
+On the Ubuntu machine, navigate to the `OS_Project` directory, open `run_project.sh` in a text editor, and update the `WIN_IP` variable to match your Windows machine's local IPv4 address:
 
 ```bash
 cd OS_Project
@@ -85,16 +95,22 @@ nano run_project.sh
 
 ### Step 3: Execute the Benchmark
 
-On the Ubuntu machine, run the master script with root privileges. This will execute the 48 runs (Group A, B, and C) and may take a few minutes to complete:
+From inside the `OS_Project` directory on the Ubuntu machine, make the master script executable and run it with root privileges. This will execute the 48 runs (Group A, B, and C) and may take a few minutes to complete:
 
 ```bash
+cd OS_Project
+chmod +x run_project.sh
 sudo ./run_project.sh
 ```
 
+*(Skip `cd OS_Project` if you are already inside the `OS_Project` directory from Step 2.)*
+
 ### Step 4: Generate Visualizations
 
-Once the script prints `[+] Execution Complete!`, generate the 4 analytical graphs by running:
+Once the script prints `[+] Execution Complete!`, ensure you are in the `OS_Project` directory and generate the 4 analytical graphs by running:
 
 ```bash
+cd OS_Project
 python3 plot_graphs.py
 ```
+
