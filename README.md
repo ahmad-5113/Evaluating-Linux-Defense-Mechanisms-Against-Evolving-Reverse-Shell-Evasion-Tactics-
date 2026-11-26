@@ -67,7 +67,6 @@ sudo apt update && sudo apt install -y \
 
 ## How to Run the Project
 
-> **Important:** All commands below must be executed from inside the `OS_Project` directory containing the project files.
 
 ### Step 1: Start the Windows Listener
 
@@ -103,7 +102,6 @@ chmod +x run_project.sh
 sudo ./run_project.sh
 ```
 
-*(Skip `cd OS_Project` if you are already inside the `OS_Project` directory from Step 2.)*
 
 ### Step 4: Generate Visualizations
 
