@@ -1,0 +1,33 @@
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 2
+Initializing random number generator from current time
+
+
+Prime numbers limit: 5000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  7503.66
+
+General statistics:
+    total time:                          10.0002s
+    total number of events:              75047
+
+Latency (ms):
+         min:                                    0.25
+         avg:                                    0.27
+         max:                                    1.09
+         95th percentile:                        0.30
+         sum:                                19990.92
+
+Threads fairness:
+    events (avg/stddev):           37523.5000/66.50
+    execution time (avg/stddev):   9.9955/0.00
+
+b'           <...>-1130    [007] ...21 15433.634884: bpf_trace_printk: DETECTED'
+b''

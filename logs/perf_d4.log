@@ -1,0 +1,44 @@
+Running as unit: run-r02e4da1e1f884a969f51c839af146b2f.scope; invocation ID: aab795c0ca134fcea491413881414658
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 2
+Initializing random number generator from current time
+
+
+Prime numbers limit: 5000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  7488.73
+
+General statistics:
+    total time:                          10.0002s
+    total number of events:              74897
+
+Latency (ms):
+         min:                                    0.26
+         avg:                                    0.27
+         max:                                    0.79
+         95th percentile:                        0.30
+         sum:                                19991.11
+
+Threads fairness:
+    events (avg/stddev):           37448.5000/17.50
+    execution time (avg/stddev):   9.9956/0.00
+
+
+ Performance counter stats for 'systemd-run --scope -p IPAddressDeny=any sysbench cpu --cpu-max-prime=5000 --threads=2 run':
+
+    84,725,317,759      cycles                                                                
+    39,071,097,514      instructions                     #    0.46  insn per cycle            
+
+      10.030527572 seconds time elapsed
+
+      20.004053000 seconds user
+       0.003000000 seconds sys
+
+
