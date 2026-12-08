@@ -1,0 +1,619 @@
+umerzain@umerzain:~/Downloads/OS Project/Final Re-Run Qwen$ sudo bash run_project.sh 192.168.100.131
+[sudo] password for umerzain: 
+[run_project] AppArmor profile loaded.
+[run_project] Attacker/Listener IP : 192.168.100.131
+[run_project] Repetitions (N)      : 5
+[run_project] Watchdog (sec)       : 3
+[run_project] Raw CSV              : /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/results_raw.csv
+[run_project] === GROUP A: baseline attacks (5 runs each) ===
+[run_project]   A/A1/run1: duration=80ms rc=127
+[run_project]   A/A1/run2: duration=67ms rc=127
+[run_project]   A/A1/run3: duration=59ms rc=127
+[run_project]   A/A1/run4: duration=69ms rc=127
+[run_project]   A/A1/run5: duration=83ms rc=127
+[run_project]   A/A2/run1: duration=83ms rc=127
+[run_project]   A/A2/run2: duration=65ms rc=127
+[run_project]   A/A2/run3: duration=71ms rc=127
+[run_project]   A/A2/run4: duration=62ms rc=127
+[run_project]   A/A2/run5: duration=56ms rc=127
+[run_project]   A/A3/run1: duration=72ms rc=2
+[run_project]   A/A3/run2: duration=91ms rc=2
+[run_project]   A/A3/run3: duration=67ms rc=2
+[run_project]   A/A3/run4: duration=71ms rc=2
+[run_project]   A/A3/run5: duration=70ms rc=2
+[run_project]   A/A4/run1: duration=82ms rc=127
+[run_project]   A/A4/run2: duration=70ms rc=127
+[run_project]   A/A4/run3: duration=73ms rc=127
+[run_project]   A/A4/run4: duration=57ms rc=127
+[run_project]   A/A4/run5: duration=77ms rc=127
+[run_project]   A/A5/run1: duration=107ms rc=2
+[run_project]   A/A5/run2: duration=108ms rc=2
+[run_project]   A/A5/run3: duration=98ms rc=2
+[run_project]   A/A5/run4: duration=120ms rc=2
+[run_project]   A/A5/run5: duration=171ms rc=2
+[run_project]   A/A6/run1: duration=84ms rc=127
+[run_project]   A/A6/run2: duration=44ms rc=127
+[run_project]   A/A6/run3: duration=70ms rc=127
+[run_project]   A/A6/run4: duration=48ms rc=127
+[run_project]   A/A6/run5: duration=71ms rc=127
+[run_project]   A/A7/run1: duration=244ms rc=2
+[run_project]   A/A7/run2: duration=267ms rc=2
+[run_project]   A/A7/run3: duration=116ms rc=2
+[run_project]   A/A7/run4: duration=106ms rc=2
+[run_project]   A/A7/run5: duration=132ms rc=2
+[run_project] === GROUP B: defense x attack matrix (5 runs each) ===
+[run_project]   B/D1/A1/run1: det=0 ttd=0ms dur=139ms
+[run_project]   B/D1/A1/run2: det=0 ttd=0ms dur=127ms
+[run_project]   B/D1/A1/run3: det=0 ttd=0ms dur=414ms
+[run_project]   B/D1/A1/run4: det=0 ttd=0ms dur=184ms
+[run_project]   B/D1/A1/run5: det=0 ttd=0ms dur=280ms
+[run_project]   B/D1/A2/run1: det=0 ttd=0ms dur=281ms
+[run_project]   B/D1/A2/run2: det=0 ttd=0ms dur=404ms
+[run_project]   B/D1/A2/run3: det=0 ttd=0ms dur=244ms
+[run_project]   B/D1/A2/run4: det=0 ttd=0ms dur=155ms
+[run_project]   B/D1/A2/run5: det=0 ttd=0ms dur=149ms
+[run_project]   B/D1/A3/run1: det=0 ttd=0ms dur=245ms
+[run_project]   B/D1/A3/run2: det=0 ttd=0ms dur=196ms
+[run_project]   B/D1/A3/run3: det=0 ttd=0ms dur=243ms
+[run_project]   B/D1/A3/run4: det=0 ttd=0ms dur=282ms
+[run_project]   B/D1/A3/run5: det=0 ttd=0ms dur=243ms
+[run_project]   B/D1/A4/run1: det=0 ttd=0ms dur=201ms
+[run_project]   B/D1/A4/run2: det=0 ttd=0ms dur=230ms
+[run_project]   B/D1/A4/run3: det=0 ttd=0ms dur=154ms
+[run_project]   B/D1/A4/run4: det=0 ttd=0ms dur=183ms
+[run_project]   B/D1/A4/run5: det=0 ttd=0ms dur=123ms
+[run_project]   B/D1/A5/run1: det=0 ttd=0ms dur=302ms
+[run_project]   B/D1/A5/run2: det=0 ttd=0ms dur=217ms
+[run_project]   B/D1/A5/run3: det=0 ttd=0ms dur=240ms
+[run_project]   B/D1/A5/run4: det=0 ttd=0ms dur=254ms
+[run_project]   B/D1/A5/run5: det=0 ttd=0ms dur=245ms
+[run_project]   B/D1/A6/run1: det=0 ttd=0ms dur=320ms
+[run_project]   B/D1/A6/run2: det=0 ttd=0ms dur=217ms
+[run_project]   B/D1/A6/run3: det=0 ttd=0ms dur=116ms
+[run_project]   B/D1/A6/run4: det=0 ttd=0ms dur=113ms
+[run_project]   B/D1/A6/run5: det=0 ttd=0ms dur=160ms
+[run_project]   B/D1/A7/run1: det=0 ttd=0ms dur=244ms
+[run_project]   B/D1/A7/run2: det=0 ttd=0ms dur=268ms
+[run_project]   B/D1/A7/run3: det=0 ttd=0ms dur=294ms
+[run_project]   B/D1/A7/run4: det=0 ttd=0ms dur=152ms
+[run_project]   B/D1/A7/run5: det=0 ttd=0ms dur=210ms
+[run_project]   B/D2/A1/run1: det=0 ttd=0ms dur=430ms
+[run_project]   B/D2/A1/run2: det=0 ttd=0ms dur=120ms
+[run_project]   B/D2/A1/run3: det=0 ttd=0ms dur=102ms
+[run_project]   B/D2/A1/run4: det=0 ttd=0ms dur=205ms
+[run_project]   B/D2/A1/run5: det=0 ttd=0ms dur=150ms
+[run_project]   B/D2/A2/run1: det=0 ttd=0ms dur=145ms
+[run_project]   B/D2/A2/run2: det=0 ttd=0ms dur=96ms
+[run_project]   B/D2/A2/run3: det=0 ttd=0ms dur=225ms
+[run_project]   B/D2/A2/run4: det=0 ttd=0ms dur=215ms
+[run_project]   B/D2/A2/run5: det=0 ttd=0ms dur=201ms
+[run_project]   B/D2/A3/run1: det=0 ttd=0ms dur=236ms
+[run_project]   B/D2/A3/run2: det=0 ttd=0ms dur=261ms
+[run_project]   B/D2/A3/run3: det=0 ttd=0ms dur=225ms
+[run_project]   B/D2/A3/run4: det=0 ttd=0ms dur=202ms
+[run_project]   B/D2/A3/run5: det=0 ttd=0ms dur=181ms
+[run_project]   B/D2/A4/run1: det=0 ttd=0ms dur=191ms
+[run_project]   B/D2/A4/run2: det=0 ttd=0ms dur=166ms
+[run_project]   B/D2/A4/run3: det=0 ttd=0ms dur=168ms
+[run_project]   B/D2/A4/run4: det=0 ttd=0ms dur=174ms
+[run_project]   B/D2/A4/run5: det=0 ttd=0ms dur=117ms
+[run_project]   B/D2/A5/run1: det=0 ttd=0ms dur=500ms
+[run_project]   B/D2/A5/run2: det=0 ttd=0ms dur=222ms
+[run_project]   B/D2/A5/run3: det=0 ttd=0ms dur=221ms
+[run_project]   B/D2/A5/run4: det=0 ttd=0ms dur=224ms
+[run_project]   B/D2/A5/run5: det=0 ttd=0ms dur=306ms
+[run_project]   B/D2/A6/run1: det=0 ttd=0ms dur=210ms
+[run_project]   B/D2/A6/run2: det=0 ttd=0ms dur=294ms
+[run_project]   B/D2/A6/run3: det=0 ttd=0ms dur=348ms
+[run_project]   B/D2/A6/run4: det=0 ttd=0ms dur=314ms
+[run_project]   B/D2/A6/run5: det=0 ttd=0ms dur=224ms
+[run_project]   B/D2/A7/run1: det=0 ttd=0ms dur=263ms
+[run_project]   B/D2/A7/run2: det=0 ttd=0ms dur=279ms
+[run_project]   B/D2/A7/run3: det=0 ttd=0ms dur=126ms
+[run_project]   B/D2/A7/run4: det=0 ttd=0ms dur=230ms
+[run_project]   B/D2/A7/run5: det=0 ttd=0ms dur=136ms
+[run_project]   B/D3/A1/run1: det=1 ttd=429ms dur=571ms
+[run_project]   B/D3/A1/run2: det=1 ttd=97ms dur=137ms
+[run_project]   B/D3/A1/run3: det=1 ttd=93ms dur=122ms
+[run_project]   B/D3/A1/run4: det=1 ttd=103ms dur=147ms
+[run_project]   B/D3/A1/run5: det=1 ttd=127ms dur=154ms
+[run_project]   B/D3/A2/run1: det=1 ttd=85ms dur=121ms
+[run_project]   B/D3/A2/run2: det=1 ttd=143ms dur=196ms
+[run_project]   B/D3/A2/run3: det=1 ttd=147ms dur=343ms
+[run_project]   B/D3/A2/run4: det=1 ttd=134ms dur=185ms
+[run_project]   B/D3/A2/run5: det=1 ttd=95ms dur=128ms
+[run_project]   B/D3/A3/run1: det=1 ttd=107ms dur=153ms
+[run_project]   B/D3/A3/run2: det=1 ttd=160ms dur=235ms
+[run_project]   B/D3/A3/run3: det=1 ttd=151ms dur=282ms
+[run_project]   B/D3/A3/run4: det=1 ttd=121ms dur=161ms
+[run_project]   B/D3/A3/run5: det=1 ttd=268ms dur=320ms
+[run_project]   B/D3/A4/run1: det=1 ttd=100ms dur=137ms
+[run_project]   B/D3/A4/run2: det=1 ttd=259ms dur=287ms
+[run_project]   B/D3/A4/run3: det=1 ttd=105ms dur=151ms
+[run_project]   B/D3/A4/run4: det=1 ttd=107ms dur=151ms
+[run_project]   B/D3/A4/run5: det=1 ttd=87ms dur=113ms
+[run_project]   B/D3/A5/run1: det=1 ttd=85ms dur=111ms
+[run_project]   B/D3/A5/run2: det=1 ttd=94ms dur=127ms
+[run_project]   B/D3/A5/run3: det=1 ttd=85ms dur=112ms
+[run_project]   B/D3/A5/run4: det=1 ttd=86ms dur=115ms
+[run_project]   B/D3/A5/run5: det=1 ttd=422ms dur=459ms
+[run_project]   B/D3/A6/run1: det=1 ttd=93ms dur=121ms
+[run_project]   B/D3/A6/run2: det=1 ttd=92ms dur=129ms
+[run_project]   B/D3/A6/run3: det=1 ttd=85ms dur=111ms
+[run_project]   B/D3/A6/run4: det=1 ttd=102ms dur=150ms
+[run_project]   B/D3/A6/run5: det=1 ttd=219ms dur=264ms
+[run_project]   B/D3/A7/run1: det=1 ttd=135ms dur=175ms
+[run_project]   B/D3/A7/run2: det=1 ttd=110ms dur=194ms
+[run_project]   B/D3/A7/run3: det=1 ttd=164ms dur=223ms
+[run_project]   B/D3/A7/run4: det=1 ttd=127ms dur=217ms
+[run_project]   B/D3/A7/run5: det=1 ttd=102ms dur=129ms
+[run_project]   B/D4/A1/run1: det=1 ttd=495ms dur=529ms
+[run_project]   B/D4/A1/run2: det=1 ttd=224ms dur=346ms
+[run_project]   B/D4/A1/run3: det=1 ttd=473ms dur=505ms
+[run_project]   B/D4/A1/run4: det=1 ttd=173ms dur=276ms
+[run_project]   B/D4/A1/run5: det=1 ttd=266ms dur=318ms
+[run_project]   B/D4/A2/run1: det=1 ttd=173ms dur=216ms
+[run_project]   B/D4/A2/run2: det=1 ttd=173ms dur=232ms
+[run_project]   B/D4/A2/run3: det=1 ttd=341ms dur=384ms
+[run_project]   B/D4/A2/run4: det=1 ttd=296ms dur=370ms
+[run_project]   B/D4/A2/run5: det=1 ttd=529ms dur=646ms
+[run_project]   B/D4/A3/run1: det=1 ttd=87ms dur=165ms
+[run_project]   B/D4/A3/run2: det=1 ttd=127ms dur=178ms
+[run_project]   B/D4/A3/run3: det=1 ttd=199ms dur=249ms
+[run_project]   B/D4/A3/run4: det=1 ttd=217ms dur=266ms
+[run_project]   B/D4/A3/run5: det=1 ttd=177ms dur=229ms
+[run_project]   B/D4/A4/run1: det=1 ttd=177ms dur=246ms
+[run_project]   B/D4/A4/run2: det=1 ttd=215ms dur=274ms
+[run_project]   B/D4/A4/run3: det=1 ttd=190ms dur=287ms
+[run_project]   B/D4/A4/run4: det=1 ttd=136ms dur=214ms
+[run_project]   B/D4/A4/run5: det=1 ttd=356ms dur=390ms
+[run_project]   B/D4/A5/run1: det=1 ttd=136ms dur=193ms
+[run_project]   B/D4/A5/run2: det=1 ttd=170ms dur=226ms
+[run_project]   B/D4/A5/run3: det=1 ttd=161ms dur=219ms
+[run_project]   B/D4/A5/run4: det=1 ttd=167ms dur=239ms
+[run_project]   B/D4/A5/run5: det=1 ttd=141ms dur=194ms
+[run_project]   B/D4/A6/run1: det=1 ttd=126ms dur=302ms
+[run_project]   B/D4/A6/run2: det=1 ttd=132ms dur=269ms
+[run_project]   B/D4/A6/run3: det=1 ttd=151ms dur=204ms
+[run_project]   B/D4/A6/run4: det=1 ttd=372ms dur=406ms
+[run_project]   B/D4/A6/run5: det=1 ttd=176ms dur=236ms
+[run_project]   B/D4/A7/run1: det=1 ttd=154ms dur=200ms
+[run_project]   B/D4/A7/run2: det=1 ttd=191ms dur=275ms
+[run_project]   B/D4/A7/run3: det=1 ttd=166ms dur=219ms
+[run_project]   B/D4/A7/run4: det=1 ttd=142ms dur=191ms
+[run_project]   B/D4/A7/run5: det=1 ttd=137ms dur=222ms
+[run_project]   B/D5/A1/run1: det=0 ttd=0ms dur=95ms
+[run_project]   B/D5/A1/run2: det=0 ttd=0ms dur=94ms
+[run_project]   B/D5/A1/run3: det=0 ttd=0ms dur=128ms
+[run_project]   B/D5/A1/run4: det=0 ttd=0ms dur=96ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+[run_project]   B/D5/A1/run5: det=0 ttd=0ms dur=254ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A2/run1: det=0 ttd=0ms dur=91ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A2/run2: det=0 ttd=0ms dur=212ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A2/run3: det=0 ttd=0ms dur=212ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A2/run4: det=0 ttd=0ms dur=150ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A2/run5: det=0 ttd=0ms dur=137ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A3/run1: det=0 ttd=0ms dur=181ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A3/run2: det=0 ttd=0ms dur=133ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A3/run3: det=0 ttd=0ms dur=165ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A3/run4: det=0 ttd=0ms dur=123ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A3/run5: det=0 ttd=0ms dur=174ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A4/run1: det=0 ttd=0ms dur=141ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A4/run2: det=0 ttd=0ms dur=150ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A4/run3: det=0 ttd=0ms dur=100ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A4/run4: det=0 ttd=0ms dur=144ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A4/run5: det=0 ttd=0ms dur=139ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A5/run1: det=0 ttd=0ms dur=188ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A5/run2: det=0 ttd=0ms dur=171ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A5/run3: det=0 ttd=0ms dur=115ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A5/run4: det=0 ttd=0ms dur=191ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A5/run5: det=0 ttd=0ms dur=149ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A6/run1: det=0 ttd=0ms dur=134ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A6/run2: det=0 ttd=0ms dur=99ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A6/run3: det=0 ttd=0ms dur=103ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A6/run4: det=0 ttd=0ms dur=93ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A6/run5: det=0 ttd=0ms dur=165ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A7/run1: det=0 ttd=0ms dur=206ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A7/run2: det=0 ttd=0ms dur=148ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A7/run3: det=0 ttd=0ms dur=218ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A7/run4: det=0 ttd=0ms dur=187ms
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   B/D5/A7/run5: det=0 ttd=0ms dur=131ms
+[run_project] === GROUP C: overhead benchmarks (5 runs each) ===
+[run_project]   C/Control/cpu/run1: 124,57020,55.68,51280996337,19200032202,3654.21
+[run_project]   C/Control/cpu/run2: 192,58144,56.78,52259532243,19220584921,3657.91
+[run_project]   C/Control/cpu/run3: 192,57992,56.63,52047241627,19893482130,3787.37
+[run_project]   C/Control/cpu/run4: 182,58120,56.76,49292359929,17193422248,3267.04
+[run_project]   C/Control/cpu/run5: 162,58068,56.71,43928509453,14965372471,2839.87
+[run_project]   C/Control/syscall/run1: 0,57964,56.61,166655364,106740513,25.11
+[run_project]   C/Control/syscall/run2: 0,57980,56.62,170852123,106245240,26.91
+[run_project]   C/Control/syscall/run3: 0,58184,56.82,143954117,104965980,22.67
+[run_project]   C/Control/syscall/run4: 0,58068,56.71,127089816,106084164,24.33
+[run_project]   C/Control/syscall/run5: 0,58052,56.69,137510232,106290821,37.63
+[run_project]   C/D1/cpu/run1: 190,58288,56.92,51522596726,17989253027,3409.97
+[run_project]   C/D1/cpu/run2: 167,58044,56.68,46075689775,16394652312,3109.17
+[run_project]   C/D1/cpu/run3: 193,58064,56.70,53151863317,23237317229,4426.81
+[run_project]   C/D1/cpu/run4: 198,58032,56.67,53616250508,23813300720,4538.68
+[run_project]   C/D1/cpu/run5: 193,57876,56.52,52473441457,21067327584,4010.86
+[run_project]   C/D1/syscall/run1: 0,58012,56.65,132115099,108592641,19.25
+[run_project]   C/D1/syscall/run2: 0,58112,56.75,139649250,109946292,22.15
+[run_project]   C/D1/syscall/run3: 0,58076,56.71,140343801,107217400,28.31
+[run_project]   C/D1/syscall/run4: 1,58008,56.65,127056156,108681621,49.24
+[run_project]   C/D1/syscall/run5: 0,58076,56.71,136413992,107154450,42.56
+[run_project]   C/D2/cpu/run1: 1173,157784,154.09,47530034962,17295184558,0
+[run_project]   C/D2/cpu/run2: 1168,158036,154.33,49038575740,17912124000,0
+[run_project]   C/D2/cpu/run3: 1175,157992,154.29,51509916799,19381216327,0
+[run_project]   C/D2/cpu/run4: 1186,157852,154.15,53327277543,20903715520,0
+[run_project]   C/D2/cpu/run5: 1196,157976,154.27,53868688709,23480717996,0
+[run_project]   C/D2/syscall/run1: 1,57712,56.36,497727130,372753853,0
+[run_project]   C/D2/syscall/run2: 1,58100,56.74,382972286,326958538,0
+[run_project]   C/D2/syscall/run3: 1,58136,56.77,461348142,348799419,0
+[run_project]   C/D2/syscall/run4: 1,57980,56.62,563835439,399249299,0
+[run_project]   C/D2/syscall/run5: 1,58152,56.79,458676048,350825829,0
+[run_project]   C/D3/cpu/run1: 156,58020,56.66,43367502153,14883834340,0
+[run_project]   C/D3/cpu/run2: 179,57784,56.43,49074758779,17260272132,0
+[run_project]   C/D3/cpu/run3: 176,58080,56.72,47929927650,16922969686,0
+[run_project]   C/D3/cpu/run4: 181,58036,56.68,50049478834,17709482807,0
+[run_project]   C/D3/cpu/run5: 184,58068,56.71,51123544447,19351933531,0
+[run_project]   C/D3/syscall/run1: 32,57968,56.61,162930747,110145244,0
+[run_project]   C/D3/syscall/run2: 55,57476,56.13,144640840,110126956,0
+[run_project]   C/D3/syscall/run3: 60,57976,56.62,172011172,109671779,0
+[run_project]   C/D3/syscall/run4: 63,57940,56.58,139665336,109072034,0
+[run_project]   C/D3/syscall/run5: 63,57552,56.20,142613154,109436151,0
+[run_project]   C/D4/cpu/run1: 88,57936,56.58,370459063,244754301,0
+[run_project]   C/D4/cpu/run2: 97,58240,56.88,319392116,243559487,0
+[run_project]   C/D4/cpu/run3: 79,57960,56.60,254775011,243556301,0
+[run_project]   C/D4/cpu/run4: 83,58036,56.68,276283865,243913846,0
+[run_project]   C/D4/cpu/run5: 84,58208,56.84,275359534,243205257,0
+[run_project]   C/D4/syscall/run1: 77,57900,56.54,247049474,243295817,0
+[run_project]   C/D4/syscall/run2: 51,58128,56.77,344927302,243979142,0
+[run_project]   C/D4/syscall/run3: 96,58160,56.80,273541598,243445569,0
+[run_project]   C/D4/syscall/run4: 74,57916,56.56,295665981,243620832,0
+[run_project]   C/D4/syscall/run5: 90,58156,56.79,329334845,243787440,0
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/cpu/run1: 188,57852,56.50,50917324493,19233567462,3655.92
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/cpu/run2: 176,57900,56.54,47604280708,16706248184,3170.19
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/cpu/run3: 190,57892,56.54,51387142165,19915775980,3787.93
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/cpu/run4: 192,58004,56.64,51990235636,20215897985,3848.35
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/cpu/run5: 189,57884,56.53,51533125867,20626111918,3925.37
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/syscall/run1: 0,58080,56.72,139224757,106247312,32.17
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/syscall/run2: 0,58008,56.65,180289631,106686932,20.82
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/syscall/run3: 0,58168,56.80,174475630,107221893,32.82
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/syscall/run4: 0,57924,56.57,169408342,106570696,17.45
+/virtual/main.c:24:38: error: cannot take the address of an rvalue of type 'void'
+   24 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+/virtual/main.c:48:38: error: cannot take the address of an rvalue of type 'void'
+   48 |     u64 *target = target_cgid.lookup(&({int key = 0;}));
+      |                                      ^~~~~~~~~~~~~~~~~
+2 errors generated.
+[d5] failed to load BPF program: Failed to compile BPF module <text>
+[run_project]   C/D5/syscall/run5: 0,57940,56.58,157782648,105179940,26.04
+[run_project] Aggregating results...
+aggregate_results.py: wrote 54 averaged rows -> /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/results_averaged.csv
+[run_project] Generating graphs...
+Matplotlib is building the font cache; this may take a moment.
+plot_graphs.py generated:
+   /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/graph_detection_matrix_table.png
+   /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/graph_baseline_attacks.png
+   /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/graph_defenses_overhead.png
+   /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/graph_combined_execution_time.png
+[run_project] DONE. Outputs in /home/umerzain/Downloads/OS Project/Final Re-Run Qwen/logs/
+[run_project] Verify teardown:  sudo aa-status | grep cyberdefense || echo 'AppArmor clean'
+[run_project] Cleanup trap firing...
+umerzain@umerzain:~/Downloads/OS Project/Final Re-Run Qwen$ 
